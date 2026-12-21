@@ -591,12 +591,12 @@ html:not(.dark) .event-tab.active { background-color: rgb(var(--ct-accent-rgb));
   }
 }
 
-/* Mobile: keep some side padding (not zero) but make it wider than before */
+/* Narrow screens: the former arrow space is no longer needed. */
 @media (max-width: 480px){
   :root{
     --toolMinH: 24px;
     --scramblePad: 1.08rem;
-    --scrambleNavSafeInset: 2.5rem;
+    --scrambleNavSafeInset: 0.5rem;
   }
   .scramble-text{
     text-wrap: wrap;
